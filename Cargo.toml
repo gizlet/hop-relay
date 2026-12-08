@@ -1,7 +1,7 @@
 [package]
 name = "hop-relay"
 description = "Hop Relay · 弹跳信使: LDtk-authored 2D pixel platformer with Rust + raylib for Gizlet handhelds, desktop, and web."
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 rust-version = "1.88"
