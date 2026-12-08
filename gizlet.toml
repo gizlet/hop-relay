@@ -1,0 +1,85 @@
+id = "io.gizlet.hop-relay"
+version = "0.1.0"
+name = "Hop Relay"
+kind = "app"
+category = "game"
+subcategories = ["platformer", "action"]
+description = "Leap, air-dash, and wire signal gates across 6 handcrafted LDtk pixel islands — with a ninja-frog courier, expressive NPC guides, and 3-star speedrun goals."
+color = "#1F6F54"
+pattern = "store/pattern.png"
+license = "MIT"
+runtime = 1
+icon = "store/icon.png"
+cover = "store/cover.png"
+screenshots = [
+  "store/level1.png",
+  "store/dash.png",
+  "store/relay.png",
+  "store/clear.png",
+  "store/title.png",
+]
+
+[names]
+zh-CN = "弹跳信使"
+
+[descriptions]
+zh-CN = "化身绿蛙信使在 6 座 LDtk 绘制的像素浮岛上奔跑、空中冲刺并接通机关连线，全收集徽章冲刺三星纪录。"
+
+[about]
+en = "store/about.en.md"
+zh-CN = "store/about.zh-CN.md"
+
+[[packages]]
+target = "aarch64-unknown-linux-gnu"
+tier = "lite"
+entry = "bin/hop-relay"
+
+[[packages]]
+target = "aarch64-apple-darwin"
+tier = "full"
+entry = "bin/hop-relay"
+
+[[packages]]
+target = "x86_64-apple-darwin"
+tier = "full"
+entry = "bin/hop-relay"
+
+[[packages]]
+target = "x86_64-pc-windows-msvc"
+tier = "full"
+entry = "bin/hop-relay.exe"
+
+[[packages]]
+target = "wasm32-unknown-emscripten"
+tier = "full"
+entry = "index.html"
+
+[[controls]]
+button = "dpad"
+action = "Move left/right and navigate menus"
+actions = { zh-CN = "左右移动与菜单导航" }
+
+[[controls]]
+button = "a"
+action = "Jump (hold for higher); confirm"
+actions = { zh-CN = "跳跃（长按高跳）；确定" }
+
+[[controls]]
+button = "b"
+action = "Air-dash / break crumbly blocks; back"
+actions = { zh-CN = "空中冲刺 / 撞破脆砖；返回" }
+
+[[controls]]
+button = "x"
+action = "Quick retry from active checkpoint"
+actions = { zh-CN = "从当前检查点快速重开" }
+
+[[controls]]
+button = "start"
+action = "Pause: resume, restart, language, stages"
+actions = { zh-CN = "暂停：继续、重来、语言、选关" }
+
+[[controls]]
+button = "select"
+action = "Switch language on title; pause in stage"
+actions = { zh-CN = "标题切语言；关内暂停" }
